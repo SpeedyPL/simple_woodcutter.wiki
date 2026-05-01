@@ -31,6 +31,23 @@ If you know how to use a stonecutter, you'll know how to use this block. Place 1
 
 ***
 
+### _Recipes_
+
+Simple woodcutting introduces a custom recipe type!
+
+> "simple_woodcutter:woodcutting"
+
+***
+
+### _JSON format (for tags and items)_
+
+<img width="432" height="225" alt="image" src="https://github.com/user-attachments/assets/2a20c759-6845-4e75-b4bc-60c10b539176" />
+
+<img width="420" height="223" alt="image" src="https://github.com/user-attachments/assets/e4265abc-f441-4270-868c-89252ab1ad90" />
+
+***
+
+
 # **_Here you'll learn how to use my code for your addons and make datapacks:_**
 
 [How to use my code?](url)
