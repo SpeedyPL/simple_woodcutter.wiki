@@ -67,7 +67,7 @@ This allows compatibility with modded wood.
   "type": "simple_woodcutter:woodcutting",
   "count": 4
   "ingredient": {
-    "tag": "biomesoplenty:logs"
+    "tag": "biomesoplenty:fir_logs"
   },
   "result": "biomesoplenty:fir_planks",
 }
