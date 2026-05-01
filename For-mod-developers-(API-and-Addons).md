@@ -66,7 +66,7 @@ The API is built on top of Minecraft’s recipe system:
 
 ## 📁 Dependency (for modders)
 
-Add the Modrinth Maven repository:
+Add the Maven repository:
 
 ```gradle (honestly? I have no idea why normal, short version doesn't work for my mod) id="api4"
 repositories {
