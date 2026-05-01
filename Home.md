@@ -1,6 +1,6 @@
-Welcome to Simple Woodcutter wiki!
+### **SIMPLE WOODCUTTER**
 
-Here you'll learn how to use my code for your addons or just datapacks!
+Here you'll learn how to use my code for your addons or just datapacks:
 
 [How to use my code?](url)
 
