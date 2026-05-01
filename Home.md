@@ -50,6 +50,6 @@ Simple woodcutting introduces a custom recipe type!
 
 # **_Here you'll learn how to use my code for your addons and make datapacks:_**
 
-[How to use my code?](url)
+[For mod developers (API and Addons)](url)
 
-[How to make datapacks?](url)
+[Custom recipes (datapacks)](url)
