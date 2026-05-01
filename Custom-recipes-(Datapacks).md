@@ -2,65 +2,82 @@
 
 Simple Woodcutter supports datapacks, allowing you to add your own woodcutting recipes without creating a mod.
 
-***
+---
 
-## Folder Structure
+## 📁 Folder Structure
 
 Your datapack should look like this:
 
+```
 data/
  └── your_namespace/
      └── recipes/
          └── example_recipe.json
+```
 
-***
+---
 
-## Basic Example
+## 🔧 Basic Example
 
+```
 {
   "type": "simple_woodcutter:woodcutting",
+  "count": 5,
   "ingredient": {
-    "item": "minecraft:oak_log"
+    "item": "minecraft:acacia_boat"
   },
-  "result": "minecraft:oak_planks",
-  "count": 4
+  "result": "minecraft:acacia_planks"
 }
+```
 
-***
+---
 
-## Fields
+## 📌 Fields
 
-- type → must be `simple_woodcutter:woodcutting`
-- ingredient → input item or tag
-- result → output item
-- count → output amount (optional, default = 1)
+* **type** → must be `simple_woodcutter:woodcutting`
+* **ingredient** → input item or tag
+* **result** → output item
+* **count** → output amount (optional, default = 1)
 
-***
+---
 
-## Using Tags
+## 🧩 Using Tags
 
 You can use tags instead of items:
 
-```md
+```
 {
   "type": "simple_woodcutter:woodcutting",
+  "count": 4,
   "ingredient": {
-    "tag": "minecraft:logs"
+    "tag": "minecraft:acacia_logs"
   },
-  "result": "minecraft:oak_planks",
-  "count": 4
+  "result": "minecraft:acacia_planks"
 }
+```
 
-***
+This allows compatibility with modded wood.
 
-## 🔥 5. Example for modded wood
+---
 
-```md
+## 🔥 Modded Example
+
+```
 {
   "type": "simple_woodcutter:woodcutting",
+  "count": 4
   "ingredient": {
     "tag": "biomesoplenty:logs"
   },
   "result": "biomesoplenty:fir_planks",
-  "count": 4
 }
+```
+
+---
+
+## 🧪 Testing Your Recipe
+
+1. Place datapack in your world or server
+2. Run `/reload`
+3. Open the Woodcutter
+4. Check if your recipe appears
