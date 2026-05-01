@@ -10,7 +10,7 @@
 ***
 
 
-### _How to craft?_
+### 🔨 _How to craft?_
 
 You'll need:
 - 3 planks (any type of wood)
@@ -21,7 +21,7 @@ and place it like this:
 <img width="479" height="233" alt="image" src="https://github.com/user-attachments/assets/da7f946a-c24c-4ab8-a049-66e19169cb54" />
 
 ***
-### _How to use it?_
+### 🪚 _How to use it?_
 
 If you know how to use a stonecutter, you'll know how to use this block. Place 1 wooden thing on the left, select what you want to get in the container in the middle and then just get your output!
 
@@ -31,7 +31,7 @@ If you know how to use a stonecutter, you'll know how to use this block. Place 1
 
 ***
 
-### _Recipes_
+### 🧾 _Recipes_
 
 Simple woodcutting introduces a custom recipe type!
 
@@ -39,7 +39,7 @@ Simple woodcutting introduces a custom recipe type!
 
 ***
 
-### _JSON format (for tags and items)_
+### 📝 _JSON format (for tags and items)_
 
 <img width="432" height="225" alt="image" src="https://github.com/user-attachments/assets/2a20c759-6845-4e75-b4bc-60c10b539176" />
 
@@ -48,7 +48,7 @@ Simple woodcutting introduces a custom recipe type!
 ***
 
 
-# **_Here you'll learn how to use my code for your addons and make datapacks:_**
+# 👨‍🎓 **_Here you'll learn how to use my code for your addons and make datapacks:_** 👩‍🎓
 
 [For mod developers (API and Addons)](url)
 
