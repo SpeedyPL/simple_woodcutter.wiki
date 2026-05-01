@@ -92,7 +92,7 @@ dependencies {
 }
 ```
 
-__file id:__
+__file id: (you have to go to the "files" section and select a version you want to use)__
 
 
 <img width="722" height="52" alt="image" src="https://github.com/user-attachments/assets/0fa99b9b-fd1d-4e30-b19f-c575ca174c92" />
