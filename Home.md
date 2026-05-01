@@ -53,3 +53,5 @@ Simple woodcutting introduces a custom recipe type!
 [For mod developers (API and Addons)](url)
 
 [Custom recipes (datapacks)](https://github.com/SpeedyPL/simple_woodcutter/wiki/Custom-recipes-(Datapacks))
+
+[Overriding/removing recipes (datapacks)](https://github.com/SpeedyPL/simple_woodcutter/wiki/Overriding-removing-recipes-(Datapacks))
