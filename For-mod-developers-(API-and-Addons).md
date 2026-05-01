@@ -81,14 +81,14 @@ Then include the mod:
 __****Forge:****__
 ```gradle id="api5"
 dependencies {
-    implementation fg.deobf("curse.maven:simple-woodcutter-(project id):(file id)")
+    implementation fg.deobf("curse.maven:simple-woodcutter-1530412:(file id)")
 }
 ```
 
 __****Fabric:****__
 ```gradle id="api5"
 dependencies {
-    modImplementation "curse.maven:simple-woodcutter-(project id):(file id)"
+    modImplementation "curse.maven:simple-woodcutter-1530412:(file id)"
 }
 ```
 
@@ -96,9 +96,3 @@ __file id: (you have to go to the "files" section and select a version you want 
 
 
 <img width="722" height="52" alt="image" src="https://github.com/user-attachments/assets/0fa99b9b-fd1d-4e30-b19f-c575ca174c92" />
-
-
-__project id:__
-
-
-<img width="369" height="284" alt="image" src="https://github.com/user-attachments/assets/03c4f639-9710-4202-a524-b227a22b85ad" />
