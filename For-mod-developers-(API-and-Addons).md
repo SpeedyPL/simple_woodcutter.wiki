@@ -68,10 +68,17 @@ The API is built on top of Minecraft’s recipe system:
 
 Add the Modrinth Maven repository:
 
-```gradle id="api4"
+```gradle (honestly? I have no idea why normal, short version doesn't work for my mod) id="api4"
 repositories {
-    maven {
-        url "https://cursemaven.com"
+    exclusiveContent {
+        forRepository {
+            maven {
+                url "https://cursemaven.com"
+            }
+        }
+        filter {
+            includeGroup "curse.maven"
+        }
     }
 }
 ```
