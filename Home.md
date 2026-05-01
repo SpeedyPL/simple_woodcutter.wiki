@@ -1,6 +1,28 @@
-### **SIMPLE WOODCUTTER**
+# **SIMPLE WOODCUTTER**
+***
 
-Here you'll learn how to use my code for your addons or just datapacks:
+### _How to craft?_
+
+You'll need:
+- 3 planks (any type of wood)
+- 3 iron ingots 
+
+and place it like this:
+
+<img width="479" height="233" alt="image" src="https://github.com/user-attachments/assets/da7f946a-c24c-4ab8-a049-66e19169cb54" />
+
+***
+### _How to use it?_
+
+If you know how to use a stonecutter, you'll know how to use this block. Place 1 wooden thing on the left, select what you want to get in the container in the middle and then just get your output!
+
+**example:**
+
+<img width="665" height="271" alt="image" src="https://github.com/user-attachments/assets/7e69230c-5843-484d-bcec-cc6c186cfb33" />
+
+***
+
+# **_Here you'll learn how to use my code for your addons and make datapacks:_**
 
 [How to use my code?](url)
 
