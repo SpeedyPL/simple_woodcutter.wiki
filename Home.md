@@ -50,7 +50,7 @@ Simple woodcutting introduces a custom recipe type!
 
 # 👨‍🎓 **_Here you'll learn how to use my code for your addons and make datapacks:_** 👩‍🎓
 
-[For mod developers (API and Addons)](url)
+[For mod developers (API and Addons)](https://github.com/SpeedyPL/simple_woodcutter/wiki/For-mod-developers-(API-and-Addons))
 
 [Custom recipes (datapacks)](https://github.com/SpeedyPL/simple_woodcutter/wiki/Custom-recipes-(Datapacks))
 
