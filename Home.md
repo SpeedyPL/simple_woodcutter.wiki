@@ -1,5 +1,14 @@
 # **SIMPLE WOODCUTTER**
 ***
+* you can easily make custom datapacks
+* already supports some modded wood (depends on the in-game tag)
+* addon-friendly
+* jei compat
+
+! support for more mods in the future !
+
+***
+
 
 ### _How to craft?_
 
