@@ -68,18 +68,10 @@ The API is built on top of Minecraft’s recipe system:
 
 Add the Maven repository:
 
-```gradle (honestly? I have no idea why normal, short version doesn't work for my mod) id="api4"
+```gradle id="api4"
 repositories {
-    exclusiveContent {
-        forRepository {
-            maven {
-                url "https://cursemaven.com"
-            }
-        }
-        filter {
-            includeGroup "curse.maven"
-        }
-    }
+	mavenCentral()
+	maven { url 'https://jitpack.io' }
 }
 ```
 
@@ -88,18 +80,14 @@ Then include the mod:
 __****Forge:****__
 ```gradle id="api5"
 dependencies {
-    implementation fg.deobf("curse.maven:simple-woodcutter-1530412:(file id)")
+        implementation fg.deobf('com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:${minecraft_version}_v.${simple_woodcutter_version}')
+	// example: implementation fg.deobf('com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:1.20.1_v.1.0.0')
 }
 ```
 
 __****Fabric:****__
 ```gradle id="api5"
 dependencies {
-    modImplementation "curse.maven:simple-woodcutter-1530412:(file id)"
+        modImplementation 'com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:${minecraft_version}_v.${simple_woodcutter_version}'
+        // example: modImplementation 'com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:1.20.1_v.1.0.0'
 }
-```
-
-__file id: (you have to go to the "files" section and select a version you want to use)__
-
-
-<img width="722" height="52" alt="image" src="https://github.com/user-attachments/assets/0fa99b9b-fd1d-4e30-b19f-c575ca174c92" />
