@@ -66,7 +66,7 @@ The API is built on top of Minecraft’s recipe system:
 
 ## 📁 Dependency (for modders)
 
-Add the Maven repository:
+Add the Maven repository (in the build.gradle):
 
 ```gradle id="api4"
 repositories {
