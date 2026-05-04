@@ -80,14 +80,14 @@ Then include the mod:
 __****Forge:****__
 ```gradle id="api5"
 dependencies {
-        implementation fg.deobf("com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:${minecraft_version}_v.${simple_woodcutter_version}")
-	// example: implementation fg.deobf("com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:1.20.1_v.1.0.0")
+        implementation fg.deobf("com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:mc-${minecraft_version}-${simple_woodcutter_version}")
+	// example: implementation fg.deobf("com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-forge:mc-1.20.1-1.0.0")
 }
 ```
 
 __****Fabric:****__
 ```gradle id="api5"
 dependencies {
-        modImplementation "com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:${minecraft_version}_v.${simple_woodcutter_version}"
-        // example: modImplementation "com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:1.20.1_v.1.0.0"
+        modImplementation "com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:mc-${minecraft_version}-${simple_woodcutter_version}"
+        // example: modImplementation "com.github.SpeedyPL.simple_woodcutter:simple_woodcutter-fabric:mc-1.20.1-1.0.0"
 }
